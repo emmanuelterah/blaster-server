@@ -108,3 +108,10 @@ Migrations are forward-only SQL files in `migrations/`, tracked in `schema_migra
   ranked" — computed from `runs` with covering indexes, so it can never drift out of sync.
 - **Progression is transactional.** A run insert and its progression update commit
   atomically; a crash mid-request can't corrupt totals.
+
+## History
+
+- **Built:** June–September 2026 on a local machine, before this repository existed.
+- **Published:** 30 November 2026. The history was reconstructed from the
+  working tree at import, so timestamps are approximate and normalized —
+  they are not a day-by-day record.
